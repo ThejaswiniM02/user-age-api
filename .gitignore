@@ -1,0 +1,17 @@
+# Binaries
+server
+*.exe
+
+# Go workspace
+/bin/
+/tmp/
+
+# Env files
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
